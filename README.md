@@ -1,10 +1,10 @@
 
 
-\# CompilerSystemApt
+# CompilerSystemApt
 
 
 
-\## 项目介绍
+## 项目介绍
 
 
 
@@ -12,7 +12,7 @@
 
 
 
-\## 实现原理
+## 实现原理
 
 
 
@@ -24,7 +24,7 @@
 
 
 
-\## 编译方法
+## 编译方法
 
 
 
@@ -34,7 +34,7 @@ cmake --build build
 
 
 
-\## 运行方法
+## 运行方法
 
 
 
@@ -42,17 +42,17 @@ cmake --build build
 
 
 
-\## 文件说明
+## 文件说明
 
 
 
-\- token.hpp：词法单元及错误诊断的数据结构
+- token.hpp：词法单元及错误诊断的数据结构
 
-\- lexer.hpp：词法分析接口
+- lexer.hpp：词法分析接口
 
-\- lexer.cpp：词法分析器实现
+- lexer.cpp：词法分析器实现
 
-\- main.cpp：输入输出及程序入口
+- main.cpp：输入输出及程序入口
 
 
 
