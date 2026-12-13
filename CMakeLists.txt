@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.16)
 
 project(CompilerSystemApt LANGUAGES CXX)
@@ -6,6 +5,8 @@ project(CompilerSystemApt LANGUAGES CXX)
 add_executable(compiler
     src/main.cpp
     src/lexer.cpp
+    src/parser.cpp
+    src/semantic.cpp
 )
 
 set_target_properties(compiler PROPERTIES
